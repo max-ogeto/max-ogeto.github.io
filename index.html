@@ -17,7 +17,6 @@
     }
     .wrap { max-width: 960px; margin: 0 auto; padding: 56px 24px 64px; }
 
-    /* ---- hero ---- */
     .hero {
       display: flex; gap: 32px; align-items: center;
       margin-bottom: 56px; flex-wrap: wrap;
@@ -25,15 +24,11 @@
     .hero-photo {
       width: 168px; height: 168px;
       border-radius: 16px;
-      object-fit: cover;
+      object-fit: cover;             /* fills the frame */
+      object-position: center top;   /* ← keeps top of photo, crops from bottom */
+      background: var(--panel);
       border: 2px solid var(--accent);
       flex-shrink: 0;
-      background: var(--panel);
-    }
-    .hero-initials {
-      display: flex; align-items: center; justify-content: center;
-      background: rgba(45,212,191,0.1); color: var(--accent);
-      font-size: 3rem; font-weight: 700; letter-spacing: 2px;
     }
     .hero-text { flex: 1; min-width: 260px; }
     .badge {
@@ -53,18 +48,14 @@
     }
     .chip:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ---- sections ---- */
     section { margin-bottom: 56px; }
     h2 {
       font-size: 0.82rem; text-transform: uppercase; letter-spacing: 1.5px;
       color: var(--muted); margin: 0 0 18px; font-weight: 600;
     }
-
-    /* ---- about ---- */
     .about p { margin: 0 0 14px; max-width: 720px; }
     .about p:last-child { margin-bottom: 0; }
 
-    /* ---- projects grid ---- */
     .projects {
       display: grid; gap: 16px;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -86,11 +77,7 @@
       border: 1px solid #134e4a; align-self: flex-start;
     }
 
-    /* ---- contact ---- */
-    .contact-list {
-      display: flex; flex-direction: column; gap: 10px;
-      max-width: 420px;
-    }
+    .contact-list { display: flex; flex-direction: column; gap: 10px; max-width: 420px; }
     .contact-row {
       display: flex; justify-content: space-between; align-items: center;
       padding: 12px 16px; background: var(--panel);
@@ -107,14 +94,12 @@
     @media (max-width: 540px) {
       .hero { flex-direction: column; align-items: flex-start; }
       .hero-photo { width: 120px; height: 120px; }
-      .hero-initials { font-size: 2.2rem; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
 
-    <!-- 1. HERO -->
     <header class="hero">
       <img src="assets/me.jpg" alt="Maxwell Ogeto" class="hero-photo" />
       <div class="hero-text">
@@ -132,25 +117,22 @@
       </div>
     </header>
 
-    <!-- 2. ABOUT -->
     <section class="about">
       <h2>About</h2>
-      <p>Hi, I'm Maxwell Ogeto — a systems and automation engineer working out of Nairobi.</p>
+      <p>Hi, I'm Maxwell Ogeto — a systems and automation engineer based in Nairobi.</p>
       <p>
         I build the infrastructure behind growth and operations teams. That includes
         intelligence pipelines that find where the right audience lives online and route
-        them into revenue, and AI tools that take repetitive admin — inquiry triage,
-        workflow automation, pre-qualification — off the team's plate so the humans can
-        focus on the actual work.
+        them into revenue, and AI tools that take repetitive tasks off the team's plate so the focus can
+        be on the actual work.
       </p>
       <p>
-        Most recently: Scriptimax (local SEO and lead acquisition) and a live inquiry-triage
-        engine for property agencies. Currently open to systems and automation roles at
-        media, growth, and operations teams.
+        Most recently: Scriptimax - local SEO and lead acquisition engine and a live inquiry-triage
+        engine for property agencies. Currently open to systems and automation roles targeting
+        growth in operations teams.
       </p>
     </section>
 
-    <!-- 3. PROJECTS -->
     <section>
       <h2>Projects</h2>
       <div class="projects">
@@ -174,7 +156,6 @@
       </div>
     </section>
 
-    <!-- 4. CONTACT -->
     <section>
       <h2>Contact</h2>
       <div class="contact-list">
