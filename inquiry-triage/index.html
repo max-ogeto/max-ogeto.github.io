@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inquiry Triage Engine — Live Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <span class="badge">LIVE SANDBOX</span>
+    <h1>Automated Inquiry &amp; Viewing Triage</h1>
+    <p class="sub">
+      Paste a real tenant message or pick a preset. The engine extracts structured fields,
+      matches it against live inventory, assigns a lead status, logs a CRM row, and drafts
+      a ready-to-send reply — all client-side, no server, no API key.
+    </p>
+  </header>
+
+  <main>
+    <section class="panel input-panel">
+      <h2>1. Incoming Message</h2>
+      <div class="presets" id="presets"></div>
+      <textarea id="messageInput" rows="4"
+        placeholder="Type a tenant inquiry…"></textarea>
+      <button id="runBtn" class="primary">Run Triage</button>
+      <p class="hint">Presets are real-world shapes: a ready buyer, a vague browser, and an out-of-budget lead.</p>
+    </section>
+
+    <section class="panel output-panel" id="outputPanel" hidden>
+      <h2>2. Triage Result</h2>
+
+      <div class="status-row">
+        <span class="label">Status</span>
+        <span id="statusBadge" class="status-badge">—</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="block">
+          <h3>Extracted Fields</h3>
+          <pre id="extractedJson" class="code"></pre>
+        </div>
+        <div class="block">
+          <h3>Matched Inventory</h3>
+          <div id="matchedUnit" class="match-card"></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>CRM Row (auto-logged)</h3>
+        <pre id="crmRow" class="code"></pre>
+      </div>
+
+      <div class="block">
+        <h3>Draft Reply</h3>
+        <pre id="draftReply" class="reply"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>End-to-end demo: parse → match → route → reply. Production version swaps regex extraction for an LLM webhook (see README).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

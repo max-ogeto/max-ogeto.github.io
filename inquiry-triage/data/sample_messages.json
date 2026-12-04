@@ -1,0 +1,17 @@
+[
+  {
+    "id": "preset-ready",
+    "label": "Ready to book",
+    "message": "Hi, is the 2BR in Kilimani still available? My budget is 45k and I can move in December 1st. I'd like to view this weekend."
+  },
+  {
+    "id": "preset-vague",
+    "label": "Vague browser",
+    "message": "how much?"
+  },
+  {
+    "id": "preset-overbudget",
+    "label": "Out of budget",
+    "message": "Looking for a 3BR in Westlands. My max is 30k."
+  }
+]

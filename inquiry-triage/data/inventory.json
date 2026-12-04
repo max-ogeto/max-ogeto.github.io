@@ -1,0 +1,65 @@
+[
+  {
+    "id": "KIL-2BR-01",
+    "property_type": "2BR",
+    "location": "Kilimani",
+    "rent_kes": 45000,
+    "status": "available",
+    "viewing_slots": ["Sat 10:00 AM", "Sun 3:00 PM"],
+    "notes": "Renovated, secure parking, borehole"
+  },
+  {
+    "id": "KIL-2BR-02",
+    "property_type": "2BR",
+    "location": "Kilimani",
+    "rent_kes": 52000,
+    "status": "available",
+    "viewing_slots": ["Sat 11:00 AM", "Mon 6:00 PM"],
+    "notes": "New build, gym, backup generator"
+  },
+  {
+    "id": "WST-3BR-01",
+    "property_type": "3BR",
+    "location": "Westlands",
+    "rent_kes": 85000,
+    "status": "available",
+    "viewing_slots": ["Sun 11:00 AM", "Tue 5:00 PM"],
+    "notes": "Family unit, DSQ, near school"
+  },
+  {
+    "id": "WST-3BR-02",
+    "property_type": "3BR",
+    "location": "Westlands",
+    "rent_kes": 95000,
+    "status": "taken",
+    "viewing_slots": [],
+    "notes": "Leased until Feb 2027"
+  },
+  {
+    "id": "KIL-1BR-01",
+    "property_type": "1BR",
+    "location": "Kilimani",
+    "rent_kes": 28000,
+    "status": "available",
+    "viewing_slots": ["Sat 2:00 PM"],
+    "notes": "Compact, ideal for singles"
+  },
+  {
+    "id": "LNR-3BR-01",
+    "property_type": "3BR",
+    "location": "Lavington",
+    "rent_kes": 120000,
+    "status": "available",
+    "viewing_slots": ["Sat 9:00 AM", "Wed 6:00 PM"],
+    "notes": "Townhouse, garden, pets allowed"
+  },
+  {
+    "id": "KIL-2BR-03",
+    "property_type": "2BR",
+    "location": "Kilimani",
+    "rent_kes": 38000,
+    "status": "available",
+    "viewing_slots": ["Sun 10:00 AM"],
+    "notes": "Older block, spacious, water tank"
+  }
+]
